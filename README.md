@@ -1,7 +1,7 @@
 
 # Hi, I'm Bervelyn Kim M. Dollesin! 👋
 
-### BS Information Technology Student | Aspiring IT Professional
+### BS Information Technology Student 
 
 ## About Me
 
